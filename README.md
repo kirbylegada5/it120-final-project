@@ -157,10 +157,3 @@ Example response:
 with primary keys, foreign keys, CHECK constraints, and a unique
 `(student_id, subject_id)` enrollment constraint. See `schema.sql` and the
 documentation for the full ERD.
-
----
-
-## 9. Authors
-
-Group _[number]_ – IT 106 – _[Section]_
-Instructor: John Michael F. Cutamora
